@@ -11,10 +11,3 @@ Como eu ainda estou aprendendo, usei o básico de programação para o site carr
 * HTML para montar os textos e a estrutura
 * CSS para arrumar as cores, fontes e o visual
 * JavaScript para deixar a página com um funcionamento mais legal
-## Como abrir o projeto no computador
-Se você quiser baixar os arquivos e mexer neles no seu computador, é só fazer assim:
-1. Baixa ou clona os arquivos do repositório
-2. Abre a pasta onde os arquivos foram salvos
-3. Clica duas vezes no arquivo index.html que ele vai abrir direto no seu navegador
-
-```
